@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block title %}AVDAN - Making Life easy, enjoyable and worth living{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-background"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Making Life Simple</span>
+                <span class="title-line accent">Enjoyable and </span>
+                <span class="title-line">Fulfilling</span>
+            </h1>
+            <p class="hero-subtitle">We work round the clock to deliver best attainable experiences.</p>
+
+            <div class="hero-cta">
+                <a href="#waitlist" class="btn-primary btn-large">Join the Waitlist</a>
+                <a href="{{ url_for('about') }}" class="btn-secondary btn-large">Learn More</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <div class="card-icon">🚀</div>
+                <div class="card-text">Innovation</div>
+            </div>
+            <div class="floating-card card-2">
+                <div class="card-icon">💡</div>
+                <div class="card-text">Solutions</div>
+            </div>
+            <div class="floating-card card-3">
+                <div class="card-icon">🎯</div>
+                <div class="card-text">Impact</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Why Choose Us</span>
+            <h2 class="section-title">Because we are set out to deliver simple, enjoyable and fulfilling experiences for you.</h2>
+            <p class="section-subtitle">We combine innovation, expertise, and vision to deliver exceptional results</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Super fast delivery</h3>
+                <p>Seamless logistics with 24-hour delivery.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Reliable Service</h3>
+                <p>Solving the "what you ordered vs what you received" mismatch.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <h3>Bundle Delivery</h3>
+                <p>All your items, delivered at once.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>AI-Powered</h3>
+                <p>Intelligent AI powering a smarter shopping experience.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Proposed Users</div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-number">99.9%</div>
+                <div class="stat-label">Time delivery</div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support</div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Cities</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Get Started?</h2>
+            <p>Join thousands of forward-thinking individuals and groups already on our waitlist.</p>
+            <a href="#waitlist" class="btn-primary btn-large">Join the Waitlist</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

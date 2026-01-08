@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard - AVDAN{% endblock %}
+
+{% block content %}
+<section class="admin-section">
+    <div class="container">
+        <div class="admin-header">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <h1>Admin Dashboard</h1>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <span style="color: var(--text-secondary);">Welcome, {{ session.admin_username }}</span>
+                    <a href="{{ url_for('admin_logout') }}" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Logout</a>
+                </div>
+            </div>
+            <p class="admin-note">✅ This page is now protected with authentication</p>
+        </div>
+
+        <!-- Waitlist Section -->
+        <div class="admin-panel">
+            <div class="panel-header">
+                <h2>Waitlist Signups ({{ waitlist|length }})</h2>
+            </div>
+            <div class="panel-content">
+                {% if waitlist %}
+                <div class="table-responsive">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Date Joined</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for entry in waitlist %}
+                            <tr>
+                                <td>{{ entry['id'] }}</td>
+                                <td>{{ entry['name'] }}</td>
+                                <td>{{ entry['email'] }}</td>
+                                <td>{{ entry['created_at'] }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <p class="empty-state">No waitlist signups yet.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Suggestions Section -->
+        <div class="admin-panel">
+            <div class="panel-header">
+                <h2>Messages & Suggestions ({{ suggestions|length }})</h2>
+            </div>
+            <div class="panel-content">
+                {% if suggestions %}
+                <div class="suggestions-list">
+                    {% for suggestion in suggestions %}
+                    <div class="suggestion-item">
+                        <div class="suggestion-header">
+                            <div>
+                                <strong>{{ suggestion['name'] }}</strong>
+                                <span class="suggestion-email">{{ suggestion['email'] }}</span>
+                            </div>
+                            <span class="suggestion-date">{{ suggestion['created_at'] }}</span>
+                        </div>
+                        <div class="suggestion-message">
+                            {{ suggestion['message'] }}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% else %}
+                <p class="empty-state">No messages or suggestions yet.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

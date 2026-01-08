@@ -1,0 +1,186 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Us - AVDAN{% endblock %}
+
+{% block content %}
+<!-- Page Hero -->
+<section class="page-hero">
+    <div class="container">
+        <div class="page-hero-content">
+            <span class="page-label">Get in Touch</span>
+            <h1 class="page-title">Let's Start a Conversation</h1>
+            <p class="page-subtitle">Have questions, suggestions, or want to learn more? We'd love to hear from you.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+    <div class="container">
+        <div class="contact-wrapper">
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h2>Let's Connect</h2>
+                <p>Whether you have a question about features, pricing, need a demo, or anything else, our team is ready to answer all your questions.</p>
+
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <div class="method-icon">📧</div>
+                        <div class="method-content">
+                            <h3>Email Us</h3>
+                            <a href="mailto:hello@nexuslab.com">hello@nexuslab.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="method-icon">💬</div>
+                        <div class="method-content">
+                            <h3>Live Chat</h3>
+                            <p>Available Mon-Fri, 9am-6pm EST</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="method-icon">🌐</div>
+                        <div class="method-content">
+                            <h3>Social Media</h3>
+                            <p>Follow us for updates and news</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <h3>Ready to get started?</h3>
+                    <a href="#waitlist" class="btn-primary">Join the Waitlist</a>
+                </div>
+            </div>
+
+            <!-- Contact Forms -->
+            <div class="contact-forms">
+                <!-- Message Form -->
+                <div class="form-container">
+                    <h3>Send Us a Message</h3>
+                    <p class="form-intro">Got a question or suggestion? Fill out the form below and we'll get back to you within 24 hours.</p>
+
+                    <form id="suggestion-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="suggestion-name">Full Name *</label>
+                                <input type="text" id="suggestion-name" name="name" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="suggestion-email">Email Address *</label>
+                                <input type="email" id="suggestion-email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="suggestion-message">Your Message *</label>
+                            <textarea id="suggestion-message" name="message" rows="6" required placeholder="Tell us what's on your mind..."></textarea>
+                            <div class="char-counter">
+                                <span id="char-count">0</span> / 500 characters
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-full">Send Message</button>
+
+                        <div id="suggestion-message-display" class="form-message"></div>
+                    </form>
+                </div>
+
+                <!-- Quick Waitlist Form -->
+                <div class="form-container quick-join">
+                    <div class="quick-join-header">
+                        <div class="quick-join-icon">🚀</div>
+                        <div>
+                            <h3>Join the Waitlist</h3>
+                            <p>Be first in line when we launch</p>
+                        </div>
+                    </div>
+
+                    <form id="quick-waitlist-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="quick-name">Full Name *</label>
+                            <input type="text" id="quick-name" name="name" required placeholder="Your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quick-email">Email Address *</label>
+                            <input type="email" id="quick-email" name="email" required placeholder="your@email.com">
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-full">Join Waitlist</button>
+
+                        <div id="quick-waitlist-message" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq-section">
+    <div class="container">
+        <div class="section-header centered">
+            <span class="section-label">FAQ</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>When will you launch?</h3>
+                <p>We're planning to launch in Q2 2026. Waitlist members will get early access before the official launch.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Is there a free trial?</h3>
+                <p>Yes! All our plans come with a 14-day free trial with full access to features. No credit card required.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I cancel anytime?</h3>
+                <p>Absolutely. There are no long-term contracts. You can cancel your subscription at any time with no penalties.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Do you offer discounts?</h3>
+                <p>We offer discounts for annual subscriptions (save 20%), nonprofits (30% off), and educational institutions (40% off).</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What about data security?</h3>
+                <p>Security is our top priority. We use enterprise-grade encryption, regular security audits, and comply with GDPR and SOC 2 standards.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How is support provided?</h3>
+                <p>We offer 24/7 email support for all plans, live chat for Core plans, and dedicated account managers for Enterprise customers.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Character counter for message textarea
+document.addEventListener('DOMContentLoaded', function() {
+    const messageTextarea = document.getElementById('suggestion-message');
+    const charCount = document.getElementById('char-count');
+
+    if (messageTextarea && charCount) {
+        messageTextarea.addEventListener('input', function() {
+            const length = this.value.length;
+            charCount.textContent = length;
+
+            if (length > 500) {
+                this.value = this.value.substring(0, 500);
+                charCount.textContent = '500';
+            }
+        });
+    }
+});
+</script>
+{% endblock %}

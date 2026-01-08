@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AVDAN - Building Tomorrow{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="{{ url_for('index') }}" class="logo">
+                    <span class="logo-mark"></span>
+                    <span class="logo-text">AVDAN</span>
+                </a>
+
+                <button class="mobile-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="nav-menu">
+                    <a href="{{ url_for('about') }}" class="nav-link {% if request.endpoint == 'about' %}active{% endif %}">About</a>
+                    <a href="{{ url_for('impact') }}" class="nav-link {% if request.endpoint == 'impact' %}active{% endif %}">Impact</a>
+                    <a href="{{ url_for('business') }}" class="nav-link {% if request.endpoint == 'business' %}active{% endif %}">Business</a>
+                    <a href="{{ url_for('contact') }}" class="nav-link {% if request.endpoint == 'contact' %}active{% endif %}">Contact</a>
+                    <a href="#waitlist" class="btn-primary btn-nav">Join Waitlist</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-mark"></span>
+                        <span class="logo-text">AVDAN</span>
+                    </div>
+                    <p class="footer-tagline">Building tomorrow's solutions, today.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="{{ url_for('about') }}">About Us</a>
+                        <a href="{{ url_for('impact') }}">Our Impact</a>
+                        <a href="{{ url_for('business') }}">Business</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="{{ url_for('contact') }}">Contact</a>
+                        <a href="#waitlist">Join Waitlist</a>
+                        <a href="mailto:hello@avdanlab.com">hello@nexuslab.com</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 AVDAN. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Waitlist Modal -->
+    <div id="waitlist-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2>Join Our Waitlist</h2>
+            <p class="modal-subtitle">Be the first to know when we launch</p>
+
+            <form id="waitlist-form">
+                <div class="form-group">
+                    <label for="waitlist-name">Full Name</label>
+                    <input type="text" id="waitlist-name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="waitlist-email">Email Address</label>
+                    <input type="email" id="waitlist-email" name="email" required>
+                </div>
+
+                <button type="submit" class="btn-primary btn-full">Join Waitlist</button>
+
+                <div id="waitlist-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

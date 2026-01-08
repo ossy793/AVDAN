@@ -1,0 +1,226 @@
+{% extends "base.html" %}
+
+{% block title %}Business Model - AVDAN{% endblock %}
+
+{% block content %}
+<!-- Page Hero -->
+<section class="page-hero">
+    <div class="container">
+        <div class="page-hero-content">
+            <span class="page-label">Business Model</span>
+            <h1 class="page-title">Sustainable Growth, Shared Success</h1>
+            <p class="page-subtitle">Our business model is designed to create value for customers while building a sustainable, scalable company.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Business Model Overview -->
+<section class="content-section">
+    <div class="container">
+        <div class="two-column">
+            <div class="column-content">
+                <h2 class="content-title">Our Approach</h2>
+                <p>We operate on a subscription-based SaaS model that aligns our success with yours. Instead of large upfront costs, we offer flexible pricing that scales with your needs. This means you only pay for what you use, and we're incentivized to continually improve the platform to keep you satisfied.</p>
+                <p>Our model is built on three core principles: transparency, flexibility, and value. We don't believe in hidden fees, locked-in contracts, or complicated pricing structures.</p>
+            </div>
+
+            <div class="column-content">
+                <div class="highlight-box">
+                    <h3>Key Differentiators</h3>
+                    <ul class="check-list">
+                        <li>No long-term contracts required</li>
+                        <li>Transparent, predictable pricing</li>
+                        <li>Free trial with full feature access</li>
+                        <li>Scale up or down anytime</li>
+                        <li>24/7 customer support included</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products & Services -->
+<section class="products-section">
+    <div class="container">
+        <div class="section-header centered">
+            <span class="section-label">What We Offer</span>
+            <h2 class="section-title">Products & Services</h2>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card featured">
+                <div class="product-badge">Most Popular</div>
+                <div class="product-header">
+                    <h3>Core Platform</h3>
+                    <div class="product-price">
+                        <span class="price-amount">$49</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                </div>
+                <p class="product-description">Our flagship product with everything you need to get started and scale your operations efficiently.</p>
+                <ul class="product-features">
+                    <li>Unlimited users</li>
+                    <li>Advanced automation tools</li>
+                    <li>Real-time analytics</li>
+                    <li>API access</li>
+                    <li>Priority support</li>
+                    <li>Custom integrations</li>
+                </ul>
+                <a href="#waitlist" class="btn-primary btn-full">Get Early Access</a>
+            </div>
+
+            <div class="product-card">
+                <div class="product-header">
+                    <h3>Enterprise</h3>
+                    <div class="product-price">
+                        <span class="price-amount">Custom</span>
+                    </div>
+                </div>
+                <p class="product-description">For large organizations requiring advanced features, dedicated support, and custom solutions.</p>
+                <ul class="product-features">
+                    <li>Everything in Core</li>
+                    <li>Dedicated account manager</li>
+                    <li>Custom SLA</li>
+                    <li>On-premise deployment option</li>
+                    <li>Advanced security features</li>
+                    <li>Training & onboarding</li>
+                </ul>
+                <a href="{{ url_for('contact') }}" class="btn-secondary btn-full">Contact Sales</a>
+            </div>
+
+            <div class="product-card">
+                <div class="product-header">
+                    <h3>Starter</h3>
+                    <div class="product-price">
+                        <span class="price-amount">$19</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                </div>
+                <p class="product-description">Perfect for small teams and startups just getting started with their automation journey.</p>
+                <ul class="product-features">
+                    <li>Up to 10 users</li>
+                    <li>Basic automation</li>
+                    <li>Standard analytics</li>
+                    <li>Email support</li>
+                    <li>Core integrations</li>
+                    <li>14-day free trial</li>
+                </ul>
+                <a href="#waitlist" class="btn-secondary btn-full">Start Free Trial</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Revenue Streams -->
+<section class="revenue-section">
+    <div class="container">
+        <div class="section-header centered">
+            <span class="section-label">Revenue Model</span>
+            <h2 class="section-title">How We Generate Value</h2>
+        </div>
+
+        <div class="revenue-grid">
+            <div class="revenue-item">
+                <div class="revenue-icon">💰</div>
+                <h3>Subscription Revenue</h3>
+                <p>Our primary revenue stream comes from monthly and annual subscriptions. Customers choose plans based on their needs and can upgrade as they grow.</p>
+                <div class="revenue-percentage">75%</div>
+            </div>
+
+            <div class="revenue-item">
+                <div class="revenue-icon">🔧</div>
+                <h3>Professional Services</h3>
+                <p>We offer implementation, customization, and training services to help enterprise clients maximize their investment.</p>
+                <div class="revenue-percentage">15%</div>
+            </div>
+
+            <div class="revenue-item">
+                <div class="revenue-icon">🤝</div>
+                <h3>Partner Ecosystem</h3>
+                <p>Revenue sharing with integration partners and marketplace transactions from third-party add-ons and extensions.</p>
+                <div class="revenue-percentage">10%</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Market Opportunity -->
+<section class="market-section">
+    <div class="container">
+        <div class="two-column">
+            <div class="column-content">
+                <span class="section-label">Market Opportunity</span>
+                <h2 class="content-title">A Growing Market</h2>
+                <p>The global business automation market is projected to reach $19.6 billion by 2028, growing at a CAGR of 12.2%. We're positioned at the intersection of several high-growth trends:</p>
+                <ul class="market-list">
+                    <li><strong>Digital Transformation:</strong> Companies accelerating their digital initiatives</li>
+                    <li><strong>Remote Work:</strong> Distributed teams need better collaboration tools</li>
+                    <li><strong>AI Adoption:</strong> Growing demand for intelligent automation</li>
+                    <li><strong>Cost Efficiency:</strong> Pressure to do more with less</li>
+                </ul>
+            </div>
+
+            <div class="column-content">
+                <div class="market-stats">
+                    <div class="market-stat-item">
+                        <div class="market-stat-value">$19.6B</div>
+                        <div class="market-stat-label">Market Size by 2028</div>
+                    </div>
+                    <div class="market-stat-item">
+                        <div class="market-stat-value">12.2%</div>
+                        <div class="market-stat-label">Annual Growth Rate</div>
+                    </div>
+                    <div class="market-stat-item">
+                        <div class="market-stat-value">68%</div>
+                        <div class="market-stat-label">Companies Seeking Solutions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Competitive Advantage -->
+<section class="advantage-section">
+    <div class="container">
+        <div class="section-header centered">
+            <span class="section-label">Why We'll Win</span>
+            <h2 class="section-title">Our Competitive Edge</h2>
+        </div>
+
+        <div class="advantage-grid">
+            <div class="advantage-card">
+                <h3>Technology Leadership</h3>
+                <p>Built on cutting-edge architecture with AI at the core, giving us a 2-3 year technical advantage over competitors.</p>
+            </div>
+
+            <div class="advantage-card">
+                <h3>User Experience</h3>
+                <p>Obsessive focus on UX makes our platform 10x easier to use than legacy solutions, driving higher adoption and retention.</p>
+            </div>
+
+            <div class="advantage-card">
+                <h3>Network Effects</h3>
+                <p>Our platform becomes more valuable as more users join, creating a defensible moat through ecosystem effects.</p>
+            </div>
+
+            <div class="advantage-card">
+                <h3>Cost Structure</h3>
+                <p>Cloud-native architecture and automation allow us to operate at 60% lower cost than traditional competitors.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Be Part of Our Growth Story</h2>
+            <p>Join our waitlist and get exclusive early access pricing.</p>
+            <a href="#waitlist" class="btn-primary btn-large">Join the Waitlist</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
